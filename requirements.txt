@@ -1,7 +1,10 @@
-re
 os
-unicodedata
 duckdb
 numpy
 pandas
 fastparquet
+seaborn
+matplotlib
+pyarrow
+sklearn
+joblib
