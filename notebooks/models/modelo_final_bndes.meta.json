@@ -1,5 +1,5 @@
 {
-  "criado_em_utc": "2026-12-07T17:25:29+00:00",
+  "criado_em_utc": "2026-12-07T19:05:02+00:00",
   "versoes": {
     "python": "3.14.3",
     "sklearn": "1.8.0",
@@ -8,7 +8,7 @@
   },
   "dados": {
     "arquivo": "..\\data\\gold\\bnds_features.parquet",
-    "sha256": "c5c2abfec0a59f144e535fb78dedad30eab5c077f1d7e764f5a5c35bad359809",
+    "sha256": "7e842e943b8e3bd1176c16c23c02f69f3b94b7e9de487728108d94fa46b73301",
     "treino": [
       2002,
       2017
@@ -37,7 +37,6 @@
     "trimestre",
     "mes_sin",
     "mes_cos",
-    "prazo_total_anos",
     "flag_longo_prazo",
     "flag_sudeste_sul",
     "flag_micro_pequena",
