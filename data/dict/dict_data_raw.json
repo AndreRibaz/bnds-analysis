@@ -63,7 +63,7 @@
     "fields": []
   },
   {
-    "name": "fonte_recurso",
+    "name": "tipo_fonte_recursos",
     "mode": "",
     "type": "STRING",
     "description": "Fonte de recursos registrada nos desembolsos do contrato",
@@ -217,7 +217,7 @@
     "fields": []
   },
   {
-    "name": "valor_operacao",
+    "name": "valor_contratado",
     "mode": "",
     "type": "FLOAT",
     "description": "Valor contratado no projeto",
@@ -252,7 +252,7 @@
     "fields": []
   },
   {
-    "name": "situacao_operacao",
+    "name": "situacao_contrato",
     "mode": "",
     "type": "STRING",
     "description": "Situação do contrato",
