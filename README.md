@@ -19,7 +19,7 @@ Esta base reúne o histórico de financiamentos concedidos pelo BNDES para empre
 
 - **ii. Análise Explanatória:** aplicar frequências, histogramas, tabelas de frequência, média, mediana, quartis, percentis e desvio padrão para caracterizar valor_operacao, prazos, portes, setores, UFs e regiões do país.
 
-- **iii. Aplicar regressão e modelos preditivos:** estimar modelos de regressão linear simples, múltipla e polinomial, com avaliação de R², resíduos e coeficientes. Construir e avaliar o modelo preditivo. Avaliar desempenho e riscos: medir MAE, RMSE, R² e erro por segmento; analisar resíduos.
+- **iii. Aplicar regressão e modelos preditivos:** estimar modelos de regressão linear simples, múltipla, com avaliações, resíduos e coeficientes. Bem como, construir e avaliar o modelo preditivo e avaliar desempenho e riscos: medir WAPE, RMSE, R² e erro por segmento; analisar resíduos.
 
 
 ## 2.2 Metadados e Fontes de Dados
