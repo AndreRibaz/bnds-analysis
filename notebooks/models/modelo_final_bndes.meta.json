@@ -1,5 +1,5 @@
 {
-  "criado_em_utc": "2026-12-07T14:36:02+00:00",
+  "criado_em_utc": "2026-12-07T17:25:29+00:00",
   "versoes": {
     "python": "3.14.3",
     "sklearn": "1.8.0",
@@ -8,7 +8,7 @@
   },
   "dados": {
     "arquivo": "..\\data\\gold\\bnds_features.parquet",
-    "sha256": "250623c0c058511417f9bf5432a4b635e1cd06ab5961526330f037f5b783943f",
+    "sha256": "c5c2abfec0a59f144e535fb78dedad30eab5c077f1d7e764f5a5c35bad359809",
     "treino": [
       2002,
       2017
@@ -20,15 +20,15 @@
   },
   "modelo": "HistGradientBoosting",
   "hiperparametros": {
-    "model__l2_regularization": 0.0,
-    "model__learning_rate": 0.05,
+    "model__l2_regularization": 1.0,
+    "model__learning_rate": 0.1,
     "model__max_leaf_nodes": 15
   },
   "features": [
     "taxa_juros",
+    "prazo_total_meses",
     "indicador_inovacao",
     "mes_contratacao",
-    "prazo_total_meses",
     "grupo_taxa_juros_ordinal",
     "flag_apoio_direto",
     "flag_cliente_publico",
@@ -74,6 +74,15 @@
     "custo_financeiro_TJLP",
     "custo_financeiro_TLP",
     "custo_financeiro_US$ / CESTA",
+    "produto_BNDES DEBENTURES SIMPLES",
+    "produto_BNDES EMPRESTIMO PONTE",
+    "produto_BNDES FINEM",
+    "produto_BNDES LIMITE DE CREDITO",
+    "produto_BNDES MICROCREDITO",
+    "produto_BNDES NAO REEMBOLSAVEL",
+    "produto_BNDES PROJECT FINANCE",
+    "produto_OPERACAO FINANCEIRA",
+    "produto_OUTROS",
     "tipo_instrumento_financeiro_freq",
     "area_operacional_bndes_AREA DE COMERCIO EXTERIOR",
     "area_operacional_bndes_AREA DE DESENVOLVIMENTO PRODUTIVO E INOVACAO",
@@ -139,17 +148,17 @@
     "regiao_Sul"
   ],
   "excluidas_por_vazamento": [],
-  "smearing_S": 2.4638756399354063,
-  "faixa_meia_largura_log": 1.4844301383190341,
-  "teto_log": 23.514789777423275,
-  "validacao_rmse_log": 1.2523297220005944,
+  "smearing_S": 1.7734616514088986,
+  "faixa_meia_largura_log": 1.3191403028074724,
+  "teto_log": 24.045518508220606,
+  "validacao_rmse_log": 0.9871645772619131,
   "teste": {
-    "Erro típico (×)": 3.3941384944588706,
-    "R² (log)": 0.3047318434384322,
-    "WAPE": 0.8356444509554437,
-    "Acerto ×2": 0.365473441108545,
-    "Viés total (mediana)": -0.6262747254103177,
-    "Viés total (média)": -0.07918738786775681
+    "Erro típico (×)": 2.476359421078729,
+    "R² (log)": 0.4975090445562321,
+    "WAPE": 0.7787015322462087,
+    "Acerto ×2": 0.4709976798143852,
+    "Viés total (mediana)": -0.42940304719570543,
+    "Viés total (média)": 0.011931817456826588
   },
-  "cobertura_faixa_teste": 0.6945727482678984
+  "cobertura_faixa_teste": 0.755800464037123
 }
