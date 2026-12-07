@@ -1,5 +1,5 @@
 {
-  "criado_em_utc": "2026-12-06T21:13:34+00:00",
+  "criado_em_utc": "2026-12-07T14:36:02+00:00",
   "versoes": {
     "python": "3.14.3",
     "sklearn": "1.8.0",
@@ -8,7 +8,7 @@
   },
   "dados": {
     "arquivo": "..\\data\\gold\\bnds_features.parquet",
-    "sha256": "e768b03e5c3965432fa43e0a42ef92a844842072e2d20c82cf662d6d78b8b8a5",
+    "sha256": "250623c0c058511417f9bf5432a4b635e1cd06ab5961526330f037f5b783943f",
     "treino": [
       2002,
       2017
@@ -20,9 +20,9 @@
   },
   "modelo": "HistGradientBoosting",
   "hiperparametros": {
-    "model__l2_regularization": 1.0,
+    "model__l2_regularization": 0.0,
     "model__learning_rate": 0.05,
-    "model__max_leaf_nodes": 31
+    "model__max_leaf_nodes": 15
   },
   "features": [
     "taxa_juros",
@@ -139,17 +139,17 @@
     "regiao_Sul"
   ],
   "excluidas_por_vazamento": [],
-  "smearing_S": 2.1735899875994544,
-  "faixa_meia_largura_log": 1.4847501033008896,
+  "smearing_S": 2.4638756399354063,
+  "faixa_meia_largura_log": 1.4844301383190341,
   "teto_log": 23.514789777423275,
-  "validacao_rmse_log": 1.2530894059819535,
+  "validacao_rmse_log": 1.2523297220005944,
   "teste": {
-    "Erro típico (×)": 3.3712618439393314,
-    "R² (log)": 0.30005992757608024,
-    "WAPE": 0.839584533753949,
-    "Acerto ×2": 0.37990762124711314,
-    "Viés total (mediana)": -0.534321425081179,
-    "Viés total (média)": 0.012194297537654997
+    "Erro típico (×)": 3.3941384944588706,
+    "R² (log)": 0.3047318434384322,
+    "WAPE": 0.8356444509554437,
+    "Acerto ×2": 0.365473441108545,
+    "Viés total (mediana)": -0.6262747254103177,
+    "Viés total (média)": -0.07918738786775681
   },
-  "cobertura_faixa_teste": 0.6963048498845266
+  "cobertura_faixa_teste": 0.6945727482678984
 }
