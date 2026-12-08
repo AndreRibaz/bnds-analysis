@@ -14,9 +14,9 @@ Esta base reúne o histórico de financiamentos concedidos pelo BNDES para empre
 
 ## 2.1 Quais são os objetivos específicos do projeto?
 
-- **i. Entender e preparar os dados:**  consolidar as camadas raw(bronza), silver e gold, vefiricar dicionário de dados, valores ausentes, inconsistências, outliers e categorias com baixa frequência.
+- **i. Entender e preparar os dados:**Construir e consolidar as camadas bronze, silver e gold, bem como vefiricar e validar a qualidade dos dados, valores ausentes, inconsistências, outliers e categorias com baixa frequência.
     
-- **ii. Análise Explanatória:** aplicar frequências, histogramas, tabelas de frequência, média, mediana, quartis, percentis e desvio padrão para caracterizar valor_operacao, prazos, portes, setores, UFs e regiões do país.
+- **ii. Análise Explanatória:** aplicar frequências, histogramas, média, mediana, quartis, percentis e desvio padrão para entender a distribuição e caracterizar valor_contratado, prazos, portes, setores, UFs e regiões do país.
 
 - **iii. Aplicar regressão e modelos preditivos:** estimar modelos de regressão linear simples, múltipla, com avaliações, medir WAPE, RMSE, R² e erro por segmento; Avaliar variáveis explicativas da base.
 
