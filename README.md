@@ -27,8 +27,8 @@ Esta base reúne o histórico de financiamentos concedidos pelo BNDES para empre
     
 - **Data:** Agosto de 2026
     
-- **Fonte dos Dados:** [Base dos Dados](https://basedosdados.org/) (Hospedado no Google Cloud BigQuery)
-    
+- **Fonte dos Dados:** [Base dos Dados]([https://basedosdados.org/](https://basedosdados.org/dataset/2810837f-e52b-4da0-a4e9-e7ad4109ffe7?table=fde61c15-fffd-4de3-840d-bd6ba2c85d1d)) ( [Fonte primária](https://www.bndes.gov.br/wps/portal/site/home/transparencia/centraldedownloads/!ut/p/z1/jZBBC4JAEIV_jddmatfKbmuZlhsKEdpeYiVTwdzYtX5_Up2kpDkMvOF778GAgBREIx9VIdtKNbLu9FFMT9wJvYBGyHHvEmSr2cbmvoN0SyB5AfhjGIL4xz8AiOH4BESvgsRrZAEfH-jOxUlI-0C0IV4HLLlNvXDsO-QDDJRsQRS1yt7_YE1G5gUInV9ynevRXXfnsm1vZmGhhZk0-VmZs-zWSOnCwm-mUpkW0j4Lt-shxSq-JnPDnl8eC3E!/dz/d5/L2dBISEvZ0FBIS9nQSEh/#) )
+  
 - **Conjunto de Dados / Tabela:** `basedosdados.br_bndes_operacoes_contratadas.operacoes_nao_automaticas`
     
 - **Provedor dos Dados:** Banco Nacional de Desenvolvimento Econômico e Social (BNDES)
